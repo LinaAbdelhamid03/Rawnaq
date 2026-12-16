@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ronaq-eg.com/sitemap.xml
